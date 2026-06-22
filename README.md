@@ -1,4 +1,4 @@
-# Brzozak's Portfolio
+# Birch's Portfolio
 
 Welcome to my professional portfolio website! This site showcases my experience in full-stack development, community management, and system administration.
 
@@ -8,7 +8,7 @@ Visit my portfolio at: [https://brzozakastiv-hue.github.io](https://brzozakastiv
 
 ## 👨‍💼 About Me
 
-I'm a passionate developer and community manager with extensive experience in:
+I'm Birch, a passionate developer and community manager with extensive experience in:
 - **Java Development** - Backend systems and application development
 - **Community Management** - Building and maintaining online communities
 - **System Administration** - Server management and platform operations
